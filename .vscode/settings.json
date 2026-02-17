@@ -1,0 +1,6 @@
+{
+    "python.globalModuleInstallation": false,
+    "chat.tools.terminal.autoApprove": {
+        "git add": true
+    }
+}
